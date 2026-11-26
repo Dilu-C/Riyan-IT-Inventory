@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RIYAN - Asset Viewer</title>
+<style>
+  * { box-sizing: border-box; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+  body { margin: 0; background: #F1F5F9; color: #0F172A; }
+  header {
+    background: #781214; color: #FFFFFF; padding: 16px 20px;
+    display: flex; align-items: center; justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  }
+  header h1 { margin: 0; font-size: 18px; letter-spacing: 1px; font-weight: 800; }
+  header a { color: #FDE68A; text-decoration: none; font-size: 13px; font-weight: 600; }
+  .container { max-width: 680px; margin: 16px auto; padding: 0 14px 40px; }
+  .card {
+    background: #FFFFFF; border-radius: 14px; overflow: hidden;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08); border: 1px solid #E2E8F0;
+  }
+  .photo-gallery {
+    background: #0F172A; display: flex; flex-direction: column; gap: 6px; padding: 8px;
+  }
+  .photo-gallery img {
+    width: 100%; max-height: 360px; object-fit: contain; border-radius: 8px; background: #1E293B;
+  }
+  .no-photo {
+    padding: 28px; text-align: center; background: #1E293B; color: #94A3B8; font-size: 13px;
+  }
+  .card-body { padding: 18px 20px; }
+  .badge-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  .badge {
+    font-size: 11px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+    text-transform: uppercase; letter-spacing: 0.4px;
+  }
+  .badge-ws { background: #DBEAFE; color: #1E40AF; }
+  .badge-cat { background: #DCFCE7; color: #166534; }
+  .asset-title { margin: 0 0 6px; font-size: 24px; font-weight: 900; color: #0F172A; }
+  .brand { font-size: 15px; font-weight: 700; color: #781214; margin-bottom: 10px; }
+  .specs-box {
+    background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 10px;
+    padding: 12px 14px; font-size: 14px; line-height: 1.5; color: #334155;
+  }
+  .siblings { margin-top: 18px; }
+  .siblings h3 { margin: 0 0 10px; font-size: 13px; text-transform: uppercase; color: #64748B; letter-spacing: 0.5px; }
+  .chip-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chip {
+    background: #F1F5F9; border: 1px solid #CBD5E1; color: #0F172A;
+    padding: 7px 12px; border-radius: 8px; font-size: 12.5px; font-weight: 700;
+    text-decoration: none;
+  }
+  .chip.active { background: #781214; color: #FFFFFF; border-color: #781214; }
+  .search-box {
+    width: 100%; padding: 12px 14px; border-radius: 10px; border: 1px solid #CBD5E1;
+    font-size: 15px; margin-bottom: 14px; outline: none;
+  }
+  .list-item {
+    display: flex; align-items: center; justify-content: space-between;
+    background: #FFFFFF; padding: 12px 14px; border-radius: 10px;
+    margin-bottom: 8px; text-decoration: none; color: inherit;
+    border: 1px solid #E2E8F0;
+  }
+  .list-item strong { color: #0F172A; font-size: 14px; }
+  .list-item span { color: #64748B; font-size: 12px; display: block; }
+  .list-pill { background: #EFF6FF; color: #1E40AF; padding: 4px 8px; border-radius: 6px; font-size: 11px; font-weight: 700; }
+</style>
+</head>
+<body>
+<header>
+  <h1>RIYAN</h1>
+  <a href="#">All 119 Assets</a>
+</header>
+<div class="container" id="app"></div>
+<script src="data.js"></script>
+<script>
+function render() {
+  const app = document.getElementById('app');
+  const rawHash = decodeURIComponent(window.location.hash.replace(/^#/, '').trim());
+  const params = new URLSearchParams(window.location.search);
+  const id = rawHash || params.get('id') || '';
+  const data = window.RIYAN_ASSETS || {};
+
+  if (id && data[id]) {
+    const item = data[id];
+    const photosHtml = (item.photos && item.photos.length > 0)
+      ? `<div class="photo-gallery">${item.photos.map(p => `<img src="${p}" alt="${item.id}" loading="lazy">`).join('')}</div>`
+      : `<div class="no-photo">No photo attached for this item yet.</div>`;
+
+    const sibHtml = (item.siblings && item.siblings.length > 0)
+      ? `<div class="siblings">
+           <h3>Items at ${item.ws}</h3>
+           <div class="chip-grid">
+             ${item.siblings.map(s => `<a class="chip ${s === item.id ? 'active' : ''}" href="#${s}">${s}</a>`).join('')}
+           </div>
+         </div>`
+      : '';
+
+    app.innerHTML = `
+      <div class="card">
+        ${photosHtml}
+        <div class="card-body">
+          <div class="badge-row">
+            <span class="badge badge-ws">${item.ws}</span>
+            <span class="badge badge-cat">${item.cat}</span>
+          </div>
+          <h2 class="asset-title">${item.id}</h2>
+          <div class="brand">${item.brand}</div>
+          <div class="specs-box">${item.specs}</div>
+          ${sibHtml}
+        </div>
+      </div>
+    `;
+    window.scrollTo(0, 0);
+    return;
+  }
+
+  // Directory view
+  const all = Object.values(data);
+  app.innerHTML = `
+    <input class="search-box" id="q" placeholder="Search Asset ID, Workstation, Brand (e.g. RYN-CPU-003, RYN-WS-01)..." oninput="filterList()">
+    <div id="list"></div>
+  `;
+  window.filterList = function() {
+    const q = (document.getElementById('q').value || '').toLowerCase();
+    const list = document.getElementById('list');
+    const filtered = all.filter(x =>
+      x.id.toLowerCase().includes(q) ||
+      x.ws.toLowerCase().includes(q) ||
+      x.brand.toLowerCase().includes(q) ||
+      x.cat.toLowerCase().includes(q)
+    );
+    list.innerHTML = filtered.map(x => `
+      <a class="list-item" href="#${x.id}">
+        <div>
+          <strong>${x.id} — ${x.cat}</strong>
+          <span>${x.brand}</span>
+        </div>
+        <div class="list-pill">${x.ws}</div>
+      </a>
+    `).join('');
+  };
+  window.filterList();
+}
+window.addEventListener('hashchange', render);
+render();
+</script>
+</body>
+</html>
