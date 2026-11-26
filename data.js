@@ -79,7 +79,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-001",
@@ -188,7 +188,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-002",
@@ -297,7 +297,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-003",
@@ -406,7 +406,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-004",
@@ -515,7 +515,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-005",
@@ -624,7 +624,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-006",
@@ -729,7 +729,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-007",
@@ -815,7 +815,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-008",
@@ -901,7 +901,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-009",
@@ -987,7 +987,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-010",
@@ -1073,7 +1073,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-011",
@@ -1159,7 +1159,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-012",
@@ -1245,7 +1245,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-013",
@@ -1331,7 +1331,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-014",
@@ -1417,7 +1417,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-015",
@@ -1503,7 +1503,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-016",
@@ -1589,7 +1589,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-017",
@@ -1675,7 +1675,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-018",
@@ -1761,7 +1761,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-019",
@@ -1847,7 +1847,7 @@ window.RIYAN_ASSETS = {
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/mouse_logitech.jpg"
     ],
     "siblings": [
       "RYN-CPU-020",
@@ -1903,7 +1903,7 @@ window.RIYAN_ASSETS = {
     "brand": "TP-Link Archer WiFi 7",
     "specs": "TP-Link WiFi 7 Tri-Band Router, Multi-Link Operation (MLO), 2.5G LAN",
     "photos": [
-      "images/mon_gigabyte.jpg"
+      "images/wifi_7.jpg"
     ],
     "siblings": []
   },
