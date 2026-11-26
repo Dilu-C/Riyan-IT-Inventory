@@ -1899,9 +1899,9 @@ window.RIYAN_ASSETS = {
   "RYN-NET-WF01": {
     "id": "RYN-NET-WF01",
     "cat": "Network AP / Router",
-    "ws": "Main Office Ceiling",
-    "brand": "TP-Link Archer WiFi 7",
-    "specs": "TP-Link WiFi 7 Tri-Band Router, Multi-Link Operation (MLO), 2.5G LAN",
+    "ws": "Main Office",
+    "brand": "TP-Link Archer BE800 Wi-Fi 7",
+    "specs": "BE19000 Tri-Band Wi-Fi 7 Router, Dual 10G Ports, LED Matrix + Touchscreen",
     "photos": [
       "images/wifi_7.jpg"
     ],
@@ -1911,9 +1911,11 @@ window.RIYAN_ASSETS = {
     "id": "RYN-SRV-LG01",
     "cat": "Central Storage Server",
     "ws": "Server Rack",
-    "brand": "LG / Custom Storage NAS",
-    "specs": "RAID Storage Array, Gigabit/10G LAN, Auto-Backup",
-    "photos": [],
+    "brand": "Synology DiskStation DS723+ NAS",
+    "specs": "2-Bay NAS File Server (LG Drive), AMD Ryzen R1600, Dual 1GbE LAN, RAID Storage",
+    "photos": [
+      "images/server_nas.jpg"
+    ],
     "siblings": []
   },
   "RYN-FAN-001": {
