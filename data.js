@@ -668,19 +668,16 @@ window.RIYAN_ASSETS = {
   "RYN-UPS-006": {
     "id": "RYN-UPS-006",
     "cat": "UPS Power Backup",
-    "ws": "RYN-WS-06",
+    "ws": "Server Rack + WiFi 7",
     "brand": "FSP UPS",
-    "specs": "FSP Line-Interactive UPS Backup Power (CPU + Dual Monitors)",
+    "specs": "FSP Line-Interactive UPS Backup Power",
+    "remarks": "Dedicated to Synology Server & TP-Link Wi-Fi 7 Router",
     "photos": [
       "images/ups_fsp.jpg"
     ],
     "siblings": [
-      "RYN-CPU-006",
-      "RYN-MON-011",
-      "RYN-MON-012",
-      "RYN-KBD-006",
-      "RYN-MSE-006",
-      "RYN-UPS-006"
+      "RYN-SRV-LG01",
+      "RYN-NET-WF01"
     ]
   },
   "RYN-CPU-007": {
