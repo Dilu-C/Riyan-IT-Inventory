@@ -107,6 +107,7 @@ function render() {
           <h2 class="asset-title">${item.id}</h2>
           <div class="brand">${item.brand}</div>
           <div class="specs-box">${item.specs}</div>
+          ${item.remarks && item.remarks !== 'Working / Good' ? `<div style="margin-top:10px;padding:10px 14px;border-radius:10px;background:#FEF2F2;border:1px solid #FCA5A5;color:#991B1B;font-size:13px;font-weight:700;">Status / Note: ${item.remarks}</div>` : ''}
           ${sibHtml}
         </div>
       </div>

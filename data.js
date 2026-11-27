@@ -5,6 +5,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-01",
     "brand": "MONOVA Mesh + GIGABYTE",
     "specs": "GIGABYTE GeForce RTX GPU, 360mm White Liquid Cooler, Antec NeoECO NE1300G 1300W PSU",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_monova.jpg",
       "images/cpu_monova_inside.jpg"
@@ -24,6 +25,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-01",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -42,6 +44,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-01",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -60,6 +63,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-01",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -78,6 +82,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-01",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -114,6 +119,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-02",
     "brand": "VG Tempered Glass + ASUS TUF",
     "specs": "ASUS TUF Gaming Motherboard, ASUS GeForce RTX GPU, Liquid Cooler (AIO)",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_vg.jpg",
       "images/cpu_vg_inside.jpg"
@@ -133,6 +139,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-02",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -151,6 +158,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-02",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -169,6 +177,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-02",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -187,6 +196,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-02",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -223,6 +233,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-03",
     "brand": "DeepCool CH560 Digital + AORUS",
     "specs": "GeForce RTX AORUS GPU, AORUS Liquid Cooler (AIO), Digital Temp Display",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_deepcool.jpg",
       "images/cpu_aorus_gpu.jpg"
@@ -242,6 +253,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-03",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -260,6 +272,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-03",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -278,6 +291,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-03",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -296,6 +310,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-03",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -332,6 +347,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-04",
     "brand": "VG Tempered Glass + ASUS TUF",
     "specs": "ASUS TUF Gaming Motherboard, ASUS GeForce RTX GPU, Liquid Cooler (AIO)",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_vg.jpg",
       "images/cpu_vg_inside.jpg"
@@ -351,6 +367,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-04",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -369,6 +386,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-04",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -387,6 +405,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-04",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -405,6 +424,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-04",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -441,6 +461,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-05",
     "brand": "MONOVA Mesh + GIGABYTE",
     "specs": "GIGABYTE GeForce RTX GPU, 360mm White Liquid Cooler, Antec NeoECO NE1300G 1300W PSU",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_monova.jpg",
       "images/cpu_monova_inside.jpg"
@@ -460,6 +481,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-05",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -478,6 +500,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-05",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -496,6 +519,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-05",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -514,6 +538,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-05",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -550,6 +575,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-06",
     "brand": "VG Tempered Glass + ASUS TUF",
     "specs": "ASUS TUF Gaming Motherboard, ASUS GeForce RTX GPU, Liquid Cooler (AIO)",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_vg.jpg",
       "images/cpu_vg_inside.jpg"
@@ -569,6 +595,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-06",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -587,6 +614,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-06",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -605,6 +633,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-06",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -623,6 +652,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-06",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -659,6 +689,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-07",
     "brand": "MONOVA Mesh + GIGABYTE",
     "specs": "GIGABYTE GeForce RTX GPU, 360mm White Liquid Cooler, Antec NeoECO NE1300G 1300W PSU",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_monova.jpg",
       "images/cpu_monova_inside.jpg"
@@ -677,6 +708,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-07",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -694,6 +726,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-07",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -711,6 +744,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-07",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -728,6 +762,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-07",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -745,6 +780,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-08",
     "brand": "VG Tempered Glass + ASUS TUF",
     "specs": "ASUS TUF Gaming Motherboard, ASUS GeForce RTX GPU, Liquid Cooler (AIO)",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_vg.jpg",
       "images/cpu_vg_inside.jpg"
@@ -763,6 +799,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-08",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -780,6 +817,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-08",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -797,6 +835,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-08",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -814,6 +853,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-08",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -831,6 +871,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-09",
     "brand": "MONOVA Mesh + GIGABYTE",
     "specs": "GIGABYTE GeForce RTX GPU, 360mm White Liquid Cooler, Antec NeoECO NE1300G 1300W PSU",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_monova.jpg",
       "images/cpu_monova_inside.jpg"
@@ -849,6 +890,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-09",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -866,6 +908,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-09",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -883,6 +926,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-09",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -900,6 +944,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-09",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -917,6 +962,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-10",
     "brand": "VG Tempered Glass + ASUS TUF",
     "specs": "ASUS TUF Gaming Motherboard, ASUS GeForce RTX GPU, Liquid Cooler (AIO)",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_vg.jpg",
       "images/cpu_vg_inside.jpg"
@@ -935,6 +981,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-10",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -952,6 +999,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-10",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -969,6 +1017,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-10",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -986,6 +1035,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-10",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -1003,6 +1053,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-11",
     "brand": "MONOVA Mesh + GIGABYTE",
     "specs": "GIGABYTE GeForce RTX GPU, 360mm White Liquid Cooler, Antec NeoECO NE1300G 1300W PSU",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_monova.jpg",
       "images/cpu_monova_inside.jpg"
@@ -1021,6 +1072,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-11",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1038,6 +1090,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-11",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1055,6 +1108,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-11",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -1072,6 +1126,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-11",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -1089,6 +1144,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-12",
     "brand": "VG Tempered Glass + ASUS TUF",
     "specs": "ASUS TUF Gaming Motherboard, ASUS GeForce RTX GPU, Liquid Cooler (AIO)",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_vg.jpg",
       "images/cpu_vg_inside.jpg"
@@ -1107,6 +1163,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-12",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1124,6 +1181,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-12",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1141,6 +1199,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-12",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -1158,6 +1217,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-12",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -1175,6 +1235,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-13",
     "brand": "MONOVA Mesh + GIGABYTE",
     "specs": "GIGABYTE GeForce RTX GPU, 360mm White Liquid Cooler, Antec NeoECO NE1300G 1300W PSU",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_monova.jpg",
       "images/cpu_monova_inside.jpg"
@@ -1193,6 +1254,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-13",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1210,6 +1272,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-13",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1227,6 +1290,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-13",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -1244,6 +1308,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-13",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -1261,6 +1326,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-14",
     "brand": "VG Tempered Glass + ASUS TUF",
     "specs": "ASUS TUF Gaming Motherboard, ASUS GeForce RTX GPU, Liquid Cooler (AIO)",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_vg.jpg",
       "images/cpu_vg_inside.jpg"
@@ -1279,6 +1345,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-14",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1296,6 +1363,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-14",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Monitor OK, but Power Cable & Adapter faulty (Not functional)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1313,6 +1381,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-14",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -1330,6 +1399,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-14",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -1347,6 +1417,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-15",
     "brand": "MONOVA Mesh + GIGABYTE",
     "specs": "GIGABYTE GeForce RTX GPU, 360mm White Liquid Cooler, Antec NeoECO NE1300G 1300W PSU",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_monova.jpg",
       "images/cpu_monova_inside.jpg"
@@ -1365,6 +1436,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-15",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1382,6 +1454,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-15",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1399,6 +1472,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-15",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -1416,6 +1490,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-15",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -1433,6 +1508,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-16",
     "brand": "VG Tempered Glass + ASUS TUF",
     "specs": "ASUS TUF Gaming Motherboard, ASUS GeForce RTX GPU, Liquid Cooler (AIO)",
+    "remarks": "Working / Good",
     "photos": [
       "images/cpu_vg.jpg",
       "images/cpu_vg_inside.jpg"
@@ -1451,6 +1527,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-16",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1468,6 +1545,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-16",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1485,6 +1563,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-16",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -1502,6 +1581,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-16",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -1519,6 +1599,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-17",
     "brand": "MONOVA Mesh + GIGABYTE",
     "specs": "GIGABYTE GeForce RTX GPU, 360mm White Liquid Cooler, Antec NeoECO NE1300G 1300W PSU",
+    "remarks": "Current / Power failure \u2014 does not turn ON",
     "photos": [
       "images/cpu_monova.jpg",
       "images/cpu_monova_inside.jpg"
@@ -1537,6 +1618,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-17",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1554,6 +1636,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-17",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Working / Good",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1571,6 +1654,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-17",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -1588,6 +1672,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-17",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Working / Good",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -1605,6 +1690,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-18",
     "brand": "VG Tempered Glass + ASUS TUF",
     "specs": "ASUS TUF Gaming Motherboard, ASUS GeForce RTX GPU, Liquid Cooler (AIO)",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/cpu_vg.jpg",
       "images/cpu_vg_inside.jpg"
@@ -1623,6 +1709,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-18",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1640,6 +1727,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-18",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1657,6 +1745,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-18",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -1674,6 +1763,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-18",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -1691,6 +1781,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-19",
     "brand": "MONOVA Mesh + GIGABYTE",
     "specs": "GIGABYTE GeForce RTX GPU, 360mm White Liquid Cooler, Antec NeoECO NE1300G 1300W PSU",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/cpu_monova.jpg",
       "images/cpu_monova_inside.jpg"
@@ -1709,6 +1800,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-19",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1726,6 +1818,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-19",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1743,6 +1836,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-19",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -1760,6 +1854,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-19",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
@@ -1777,6 +1872,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-20",
     "brand": "VG Tempered Glass + ASUS TUF",
     "specs": "ASUS TUF Gaming Motherboard, ASUS GeForce RTX GPU, Liquid Cooler (AIO)",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/cpu_vg.jpg",
       "images/cpu_vg_inside.jpg"
@@ -1795,6 +1891,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-20",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1812,6 +1909,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-20",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1829,6 +1927,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-20",
     "brand": "Logitech K120 USB",
     "specs": "Logitech K120 Wired Full-Size Keyboard (Black)",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/kbd_logitech.jpg"
     ],
@@ -1846,6 +1945,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-20",
     "brand": "Logitech B100 / M90 USB",
     "specs": "Logitech Wired Optical USB Mouse (Black)",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mouse_logitech.jpg"
     ],
