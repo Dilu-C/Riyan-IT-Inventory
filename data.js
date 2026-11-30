@@ -44,7 +44,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-01",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -101,6 +101,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-01",
     "brand": "FSP UPS",
     "specs": "FSP Line-Interactive UPS Backup Power (CPU + Dual Monitors)",
+    "remarks": "Working / Good",
     "photos": [
       "images/ups_fsp.jpg"
     ],
@@ -158,7 +159,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-02",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -215,6 +216,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-02",
     "brand": "FSP UPS",
     "specs": "FSP Line-Interactive UPS Backup Power (CPU + Dual Monitors)",
+    "remarks": "Working / Good",
     "photos": [
       "images/ups_fsp.jpg"
     ],
@@ -272,7 +274,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-03",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -329,6 +331,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-03",
     "brand": "FSP UPS",
     "specs": "FSP Line-Interactive UPS Backup Power (CPU + Dual Monitors)",
+    "remarks": "DEAD / Faulty \u2014 UPS #3 not working",
     "photos": [
       "images/ups_fsp.jpg"
     ],
@@ -386,7 +389,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-04",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -443,6 +446,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-04",
     "brand": "FSP UPS",
     "specs": "FSP Line-Interactive UPS Backup Power (CPU + Dual Monitors)",
+    "remarks": "Working / Good",
     "photos": [
       "images/ups_fsp.jpg"
     ],
@@ -500,7 +504,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-05",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -557,6 +561,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-05",
     "brand": "FSP UPS",
     "specs": "FSP Line-Interactive UPS Backup Power (CPU + Dual Monitors)",
+    "remarks": "Working / Good",
     "photos": [
       "images/ups_fsp.jpg"
     ],
@@ -614,7 +619,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-06",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -723,7 +728,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-07",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -814,7 +819,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-08",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -905,7 +910,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-09",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -996,7 +1001,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-10",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1087,7 +1092,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-11",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1178,7 +1183,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-12",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1269,7 +1274,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-13",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1414,7 +1419,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-15",
     "brand": "MONOVA Mesh + GIGABYTE",
     "specs": "GIGABYTE GeForce RTX GPU, 360mm White Liquid Cooler, Antec NeoECO NE1300G 1300W PSU",
-    "remarks": "Working / Good",
+    "remarks": "Zotac VGA no display output \u2014 running on Direct Motherboard output",
     "photos": [
       "images/cpu_monova.jpg",
       "images/cpu_monova_inside.jpg"
@@ -1451,7 +1456,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-15",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1542,7 +1547,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-16",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1633,7 +1638,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-17",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working / Good",
+    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
     "photos": [
       "images/mon_asus.jpg"
     ],
