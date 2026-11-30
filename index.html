@@ -36,6 +36,7 @@
   }
   .badge-ws { background: #DBEAFE; color: #1E40AF; }
   .badge-cat { background: #DCFCE7; color: #166534; }
+  .badge-member { background: #FEF3C7; color: #92400E; }
   .asset-title { margin: 0 0 6px; font-size: 24px; font-weight: 900; color: #0F172A; }
   .brand { font-size: 15px; font-weight: 700; color: #781214; margin-bottom: 10px; }
   .specs-box {
@@ -103,6 +104,7 @@ function render() {
           <div class="badge-row">
             <span class="badge badge-ws">${item.ws}</span>
             <span class="badge badge-cat">${item.cat}</span>
+            ${item.member ? `<span class="badge badge-member">${item.member_id ? item.member_id + ' • ' : ''}${item.member}</span>` : ''}
           </div>
           <h2 class="asset-title">${item.id}</h2>
           <div class="brand">${item.brand}</div>
@@ -126,7 +128,7 @@ function render() {
   // Directory view
   const all = Object.values(data);
   app.innerHTML = `
-    <input class="search-box" id="q" placeholder="Search Asset ID, Workstation, Brand (e.g. RYN-CPU-003, RYN-WS-01)..." oninput="filterList()">
+    <input class="search-box" id="q" placeholder="Search Asset ID, Member, RSL ID, Workstation (e.g. Asanka, RSL 013)..." oninput="filterList()">
     <div id="list"></div>
   `;
   window.filterList = function() {
@@ -136,13 +138,15 @@ function render() {
       x.id.toLowerCase().includes(q) ||
       x.ws.toLowerCase().includes(q) ||
       x.brand.toLowerCase().includes(q) ||
-      x.cat.toLowerCase().includes(q)
+      x.cat.toLowerCase().includes(q) ||
+      (x.member || '').toLowerCase().includes(q) ||
+      (x.member_id || '').toLowerCase().includes(q)
     );
     list.innerHTML = filtered.map(x => `
       <a class="list-item" href="#${x.id}">
         <div>
           <strong>${x.id} — ${x.cat}</strong>
-          <span>${x.brand}</span>
+          <span>${x.brand}${x.member ? ' • ' + (x.member_id ? x.member_id + ' ' : '') + x.member : ''}</span>
         </div>
         <div class="list-pill">${x.ws}</div>
       </a>

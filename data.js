@@ -17,7 +17,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-001",
       "RYN-MSE-001",
       "RYN-UPS-001"
-    ]
+    ],
+    "member": "Udarie",
+    "member_id": "RSL 001"
   },
   "RYN-MON-001": {
     "id": "RYN-MON-001",
@@ -36,7 +38,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-001",
       "RYN-MSE-001",
       "RYN-UPS-001"
-    ]
+    ],
+    "member": "Udarie",
+    "member_id": "RSL 001"
   },
   "RYN-MON-002": {
     "id": "RYN-MON-002",
@@ -55,7 +59,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-001",
       "RYN-MSE-001",
       "RYN-UPS-001"
-    ]
+    ],
+    "member": "Udarie",
+    "member_id": "RSL 001"
   },
   "RYN-KBD-001": {
     "id": "RYN-KBD-001",
@@ -74,7 +80,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-001",
       "RYN-MSE-001",
       "RYN-UPS-001"
-    ]
+    ],
+    "member": "Udarie",
+    "member_id": "RSL 001"
   },
   "RYN-MSE-001": {
     "id": "RYN-MSE-001",
@@ -93,7 +101,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-001",
       "RYN-MSE-001",
       "RYN-UPS-001"
-    ]
+    ],
+    "member": "Udarie",
+    "member_id": "RSL 001"
   },
   "RYN-UPS-001": {
     "id": "RYN-UPS-001",
@@ -112,7 +122,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-001",
       "RYN-MSE-001",
       "RYN-UPS-001"
-    ]
+    ],
+    "member": "Udarie",
+    "member_id": "RSL 001"
   },
   "RYN-CPU-002": {
     "id": "RYN-CPU-002",
@@ -132,7 +144,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-002",
       "RYN-MSE-002",
       "RYN-UPS-002"
-    ]
+    ],
+    "member": "Arisha",
+    "member_id": "RSL 002"
   },
   "RYN-MON-003": {
     "id": "RYN-MON-003",
@@ -151,7 +165,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-002",
       "RYN-MSE-002",
       "RYN-UPS-002"
-    ]
+    ],
+    "member": "Arisha",
+    "member_id": "RSL 002"
   },
   "RYN-MON-004": {
     "id": "RYN-MON-004",
@@ -170,7 +186,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-002",
       "RYN-MSE-002",
       "RYN-UPS-002"
-    ]
+    ],
+    "member": "Arisha",
+    "member_id": "RSL 002"
   },
   "RYN-KBD-002": {
     "id": "RYN-KBD-002",
@@ -189,7 +207,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-002",
       "RYN-MSE-002",
       "RYN-UPS-002"
-    ]
+    ],
+    "member": "Arisha",
+    "member_id": "RSL 002"
   },
   "RYN-MSE-002": {
     "id": "RYN-MSE-002",
@@ -208,7 +228,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-002",
       "RYN-MSE-002",
       "RYN-UPS-002"
-    ]
+    ],
+    "member": "Arisha",
+    "member_id": "RSL 002"
   },
   "RYN-UPS-002": {
     "id": "RYN-UPS-002",
@@ -227,7 +249,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-002",
       "RYN-MSE-002",
       "RYN-UPS-002"
-    ]
+    ],
+    "member": "Arisha",
+    "member_id": "RSL 002"
   },
   "RYN-CPU-003": {
     "id": "RYN-CPU-003",
@@ -247,7 +271,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-003",
       "RYN-MSE-003",
       "RYN-UPS-003"
-    ]
+    ],
+    "member": "Dilupa",
+    "member_id": "RSL 003"
   },
   "RYN-MON-005": {
     "id": "RYN-MON-005",
@@ -266,7 +292,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-003",
       "RYN-MSE-003",
       "RYN-UPS-003"
-    ]
+    ],
+    "member": "Dilupa",
+    "member_id": "RSL 003"
   },
   "RYN-MON-006": {
     "id": "RYN-MON-006",
@@ -285,7 +313,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-003",
       "RYN-MSE-003",
       "RYN-UPS-003"
-    ]
+    ],
+    "member": "Dilupa",
+    "member_id": "RSL 003"
   },
   "RYN-KBD-003": {
     "id": "RYN-KBD-003",
@@ -304,7 +334,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-003",
       "RYN-MSE-003",
       "RYN-UPS-003"
-    ]
+    ],
+    "member": "Dilupa",
+    "member_id": "RSL 003"
   },
   "RYN-MSE-003": {
     "id": "RYN-MSE-003",
@@ -323,7 +355,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-003",
       "RYN-MSE-003",
       "RYN-UPS-003"
-    ]
+    ],
+    "member": "Dilupa",
+    "member_id": "RSL 003"
   },
   "RYN-UPS-003": {
     "id": "RYN-UPS-003",
@@ -342,7 +376,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-003",
       "RYN-MSE-003",
       "RYN-UPS-003"
-    ]
+    ],
+    "member": "Dilupa",
+    "member_id": "RSL 003"
   },
   "RYN-CPU-004": {
     "id": "RYN-CPU-004",
@@ -362,7 +398,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-004",
       "RYN-MSE-004",
       "RYN-UPS-004"
-    ]
+    ],
+    "member": "Chamara",
+    "member_id": "RSL 004"
   },
   "RYN-MON-007": {
     "id": "RYN-MON-007",
@@ -381,7 +419,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-004",
       "RYN-MSE-004",
       "RYN-UPS-004"
-    ]
+    ],
+    "member": "Chamara",
+    "member_id": "RSL 004"
   },
   "RYN-MON-008": {
     "id": "RYN-MON-008",
@@ -400,7 +440,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-004",
       "RYN-MSE-004",
       "RYN-UPS-004"
-    ]
+    ],
+    "member": "Chamara",
+    "member_id": "RSL 004"
   },
   "RYN-KBD-004": {
     "id": "RYN-KBD-004",
@@ -419,7 +461,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-004",
       "RYN-MSE-004",
       "RYN-UPS-004"
-    ]
+    ],
+    "member": "Chamara",
+    "member_id": "RSL 004"
   },
   "RYN-MSE-004": {
     "id": "RYN-MSE-004",
@@ -438,7 +482,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-004",
       "RYN-MSE-004",
       "RYN-UPS-004"
-    ]
+    ],
+    "member": "Chamara",
+    "member_id": "RSL 004"
   },
   "RYN-UPS-004": {
     "id": "RYN-UPS-004",
@@ -457,7 +503,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-004",
       "RYN-MSE-004",
       "RYN-UPS-004"
-    ]
+    ],
+    "member": "Chamara",
+    "member_id": "RSL 004"
   },
   "RYN-CPU-005": {
     "id": "RYN-CPU-005",
@@ -477,7 +525,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-005",
       "RYN-MSE-005",
       "RYN-UPS-005"
-    ]
+    ],
+    "member": "Jenith",
+    "member_id": "RSL 005"
   },
   "RYN-MON-009": {
     "id": "RYN-MON-009",
@@ -496,7 +546,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-005",
       "RYN-MSE-005",
       "RYN-UPS-005"
-    ]
+    ],
+    "member": "Jenith",
+    "member_id": "RSL 005"
   },
   "RYN-MON-010": {
     "id": "RYN-MON-010",
@@ -515,7 +567,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-005",
       "RYN-MSE-005",
       "RYN-UPS-005"
-    ]
+    ],
+    "member": "Jenith",
+    "member_id": "RSL 005"
   },
   "RYN-KBD-005": {
     "id": "RYN-KBD-005",
@@ -534,7 +588,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-005",
       "RYN-MSE-005",
       "RYN-UPS-005"
-    ]
+    ],
+    "member": "Jenith",
+    "member_id": "RSL 005"
   },
   "RYN-MSE-005": {
     "id": "RYN-MSE-005",
@@ -553,7 +609,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-005",
       "RYN-MSE-005",
       "RYN-UPS-005"
-    ]
+    ],
+    "member": "Jenith",
+    "member_id": "RSL 005"
   },
   "RYN-UPS-005": {
     "id": "RYN-UPS-005",
@@ -572,7 +630,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-005",
       "RYN-MSE-005",
       "RYN-UPS-005"
-    ]
+    ],
+    "member": "Jenith",
+    "member_id": "RSL 005"
   },
   "RYN-CPU-006": {
     "id": "RYN-CPU-006",
@@ -592,7 +652,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-006",
       "RYN-MSE-006",
       "RYN-UPS-006"
-    ]
+    ],
+    "member": "Mahesha",
+    "member_id": "RSL 006"
   },
   "RYN-MON-011": {
     "id": "RYN-MON-011",
@@ -611,7 +673,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-006",
       "RYN-MSE-006",
       "RYN-UPS-006"
-    ]
+    ],
+    "member": "Mahesha",
+    "member_id": "RSL 006"
   },
   "RYN-MON-012": {
     "id": "RYN-MON-012",
@@ -630,7 +694,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-006",
       "RYN-MSE-006",
       "RYN-UPS-006"
-    ]
+    ],
+    "member": "Mahesha",
+    "member_id": "RSL 006"
   },
   "RYN-KBD-006": {
     "id": "RYN-KBD-006",
@@ -649,7 +715,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-006",
       "RYN-MSE-006",
       "RYN-UPS-006"
-    ]
+    ],
+    "member": "Mahesha",
+    "member_id": "RSL 006"
   },
   "RYN-MSE-006": {
     "id": "RYN-MSE-006",
@@ -668,7 +736,9 @@ window.RIYAN_ASSETS = {
       "RYN-KBD-006",
       "RYN-MSE-006",
       "RYN-UPS-006"
-    ]
+    ],
+    "member": "Mahesha",
+    "member_id": "RSL 006"
   },
   "RYN-UPS-006": {
     "id": "RYN-UPS-006",
@@ -683,7 +753,9 @@ window.RIYAN_ASSETS = {
     "siblings": [
       "RYN-SRV-LG01",
       "RYN-NET-WF01"
-    ]
+    ],
+    "member": "Server & Network (NAS + WiFi 7)",
+    "member_id": "ADMIN"
   },
   "RYN-CPU-007": {
     "id": "RYN-CPU-007",
@@ -702,7 +774,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-014",
       "RYN-KBD-007",
       "RYN-MSE-007"
-    ]
+    ],
+    "member": "Chalana",
+    "member_id": "RSL 007"
   },
   "RYN-MON-013": {
     "id": "RYN-MON-013",
@@ -720,7 +794,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-014",
       "RYN-KBD-007",
       "RYN-MSE-007"
-    ]
+    ],
+    "member": "Chalana",
+    "member_id": "RSL 007"
   },
   "RYN-MON-014": {
     "id": "RYN-MON-014",
@@ -738,7 +814,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-014",
       "RYN-KBD-007",
       "RYN-MSE-007"
-    ]
+    ],
+    "member": "Chalana",
+    "member_id": "RSL 007"
   },
   "RYN-KBD-007": {
     "id": "RYN-KBD-007",
@@ -756,7 +834,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-014",
       "RYN-KBD-007",
       "RYN-MSE-007"
-    ]
+    ],
+    "member": "Chalana",
+    "member_id": "RSL 007"
   },
   "RYN-MSE-007": {
     "id": "RYN-MSE-007",
@@ -774,7 +854,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-014",
       "RYN-KBD-007",
       "RYN-MSE-007"
-    ]
+    ],
+    "member": "Chalana",
+    "member_id": "RSL 007"
   },
   "RYN-CPU-008": {
     "id": "RYN-CPU-008",
@@ -793,7 +875,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-016",
       "RYN-KBD-008",
       "RYN-MSE-008"
-    ]
+    ],
+    "member": "Chathuranga",
+    "member_id": "RSL 008"
   },
   "RYN-MON-015": {
     "id": "RYN-MON-015",
@@ -811,7 +895,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-016",
       "RYN-KBD-008",
       "RYN-MSE-008"
-    ]
+    ],
+    "member": "Chathuranga",
+    "member_id": "RSL 008"
   },
   "RYN-MON-016": {
     "id": "RYN-MON-016",
@@ -829,7 +915,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-016",
       "RYN-KBD-008",
       "RYN-MSE-008"
-    ]
+    ],
+    "member": "Chathuranga",
+    "member_id": "RSL 008"
   },
   "RYN-KBD-008": {
     "id": "RYN-KBD-008",
@@ -847,7 +935,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-016",
       "RYN-KBD-008",
       "RYN-MSE-008"
-    ]
+    ],
+    "member": "Chathuranga",
+    "member_id": "RSL 008"
   },
   "RYN-MSE-008": {
     "id": "RYN-MSE-008",
@@ -865,7 +955,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-016",
       "RYN-KBD-008",
       "RYN-MSE-008"
-    ]
+    ],
+    "member": "Chathuranga",
+    "member_id": "RSL 008"
   },
   "RYN-CPU-009": {
     "id": "RYN-CPU-009",
@@ -884,7 +976,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-018",
       "RYN-KBD-009",
       "RYN-MSE-009"
-    ]
+    ],
+    "member": "Shakini",
+    "member_id": "RSL 009"
   },
   "RYN-MON-017": {
     "id": "RYN-MON-017",
@@ -902,7 +996,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-018",
       "RYN-KBD-009",
       "RYN-MSE-009"
-    ]
+    ],
+    "member": "Shakini",
+    "member_id": "RSL 009"
   },
   "RYN-MON-018": {
     "id": "RYN-MON-018",
@@ -920,7 +1016,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-018",
       "RYN-KBD-009",
       "RYN-MSE-009"
-    ]
+    ],
+    "member": "Shakini",
+    "member_id": "RSL 009"
   },
   "RYN-KBD-009": {
     "id": "RYN-KBD-009",
@@ -938,7 +1036,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-018",
       "RYN-KBD-009",
       "RYN-MSE-009"
-    ]
+    ],
+    "member": "Shakini",
+    "member_id": "RSL 009"
   },
   "RYN-MSE-009": {
     "id": "RYN-MSE-009",
@@ -956,7 +1056,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-018",
       "RYN-KBD-009",
       "RYN-MSE-009"
-    ]
+    ],
+    "member": "Shakini",
+    "member_id": "RSL 009"
   },
   "RYN-CPU-010": {
     "id": "RYN-CPU-010",
@@ -975,7 +1077,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-020",
       "RYN-KBD-010",
       "RYN-MSE-010"
-    ]
+    ],
+    "member": "Amila",
+    "member_id": "RSL 010"
   },
   "RYN-MON-019": {
     "id": "RYN-MON-019",
@@ -983,7 +1087,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-10",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Primary (Left))",
-    "remarks": "Working / Good",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -993,7 +1097,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-020",
       "RYN-KBD-010",
       "RYN-MSE-010"
-    ]
+    ],
+    "member": "Amila",
+    "member_id": "RSL 010"
   },
   "RYN-MON-020": {
     "id": "RYN-MON-020",
@@ -1001,7 +1107,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-10",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Working (Connected via Display Adapter)",
+    "remarks": "Not Purchased Yet",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1011,7 +1117,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-020",
       "RYN-KBD-010",
       "RYN-MSE-010"
-    ]
+    ],
+    "member": "Amila",
+    "member_id": "RSL 010"
   },
   "RYN-KBD-010": {
     "id": "RYN-KBD-010",
@@ -1029,7 +1137,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-020",
       "RYN-KBD-010",
       "RYN-MSE-010"
-    ]
+    ],
+    "member": "Amila",
+    "member_id": "RSL 010"
   },
   "RYN-MSE-010": {
     "id": "RYN-MSE-010",
@@ -1047,7 +1157,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-020",
       "RYN-KBD-010",
       "RYN-MSE-010"
-    ]
+    ],
+    "member": "Amila",
+    "member_id": "RSL 010"
   },
   "RYN-CPU-011": {
     "id": "RYN-CPU-011",
@@ -1066,7 +1178,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-022",
       "RYN-KBD-011",
       "RYN-MSE-011"
-    ]
+    ],
+    "member": "Shazeen",
+    "member_id": "RSL 011"
   },
   "RYN-MON-021": {
     "id": "RYN-MON-021",
@@ -1084,7 +1198,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-022",
       "RYN-KBD-011",
       "RYN-MSE-011"
-    ]
+    ],
+    "member": "Shazeen",
+    "member_id": "RSL 011"
   },
   "RYN-MON-022": {
     "id": "RYN-MON-022",
@@ -1102,7 +1218,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-022",
       "RYN-KBD-011",
       "RYN-MSE-011"
-    ]
+    ],
+    "member": "Shazeen",
+    "member_id": "RSL 011"
   },
   "RYN-KBD-011": {
     "id": "RYN-KBD-011",
@@ -1120,7 +1238,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-022",
       "RYN-KBD-011",
       "RYN-MSE-011"
-    ]
+    ],
+    "member": "Shazeen",
+    "member_id": "RSL 011"
   },
   "RYN-MSE-011": {
     "id": "RYN-MSE-011",
@@ -1138,7 +1258,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-022",
       "RYN-KBD-011",
       "RYN-MSE-011"
-    ]
+    ],
+    "member": "Shazeen",
+    "member_id": "RSL 011"
   },
   "RYN-CPU-012": {
     "id": "RYN-CPU-012",
@@ -1157,7 +1279,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-024",
       "RYN-KBD-012",
       "RYN-MSE-012"
-    ]
+    ],
+    "member": "Dilma",
+    "member_id": "RSL 012"
   },
   "RYN-MON-023": {
     "id": "RYN-MON-023",
@@ -1175,7 +1299,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-024",
       "RYN-KBD-012",
       "RYN-MSE-012"
-    ]
+    ],
+    "member": "Dilma",
+    "member_id": "RSL 012"
   },
   "RYN-MON-024": {
     "id": "RYN-MON-024",
@@ -1193,7 +1319,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-024",
       "RYN-KBD-012",
       "RYN-MSE-012"
-    ]
+    ],
+    "member": "Dilma",
+    "member_id": "RSL 012"
   },
   "RYN-KBD-012": {
     "id": "RYN-KBD-012",
@@ -1211,7 +1339,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-024",
       "RYN-KBD-012",
       "RYN-MSE-012"
-    ]
+    ],
+    "member": "Dilma",
+    "member_id": "RSL 012"
   },
   "RYN-MSE-012": {
     "id": "RYN-MSE-012",
@@ -1229,7 +1359,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-024",
       "RYN-KBD-012",
       "RYN-MSE-012"
-    ]
+    ],
+    "member": "Dilma",
+    "member_id": "RSL 012"
   },
   "RYN-CPU-013": {
     "id": "RYN-CPU-013",
@@ -1248,7 +1380,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-026",
       "RYN-KBD-013",
       "RYN-MSE-013"
-    ]
+    ],
+    "member": "Asanka",
+    "member_id": "RSL 013"
   },
   "RYN-MON-025": {
     "id": "RYN-MON-025",
@@ -1266,7 +1400,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-026",
       "RYN-KBD-013",
       "RYN-MSE-013"
-    ]
+    ],
+    "member": "Asanka",
+    "member_id": "RSL 013"
   },
   "RYN-MON-026": {
     "id": "RYN-MON-026",
@@ -1284,7 +1420,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-026",
       "RYN-KBD-013",
       "RYN-MSE-013"
-    ]
+    ],
+    "member": "Asanka",
+    "member_id": "RSL 013"
   },
   "RYN-KBD-013": {
     "id": "RYN-KBD-013",
@@ -1302,7 +1440,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-026",
       "RYN-KBD-013",
       "RYN-MSE-013"
-    ]
+    ],
+    "member": "Asanka",
+    "member_id": "RSL 013"
   },
   "RYN-MSE-013": {
     "id": "RYN-MSE-013",
@@ -1320,7 +1460,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-026",
       "RYN-KBD-013",
       "RYN-MSE-013"
-    ]
+    ],
+    "member": "Asanka",
+    "member_id": "RSL 013"
   },
   "RYN-CPU-014": {
     "id": "RYN-CPU-014",
@@ -1339,7 +1481,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-028",
       "RYN-KBD-014",
       "RYN-MSE-014"
-    ]
+    ],
+    "member": "Namila",
+    "member_id": "RSL 014"
   },
   "RYN-MON-027": {
     "id": "RYN-MON-027",
@@ -1357,7 +1501,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-028",
       "RYN-KBD-014",
       "RYN-MSE-014"
-    ]
+    ],
+    "member": "Namila",
+    "member_id": "RSL 014"
   },
   "RYN-MON-028": {
     "id": "RYN-MON-028",
@@ -1375,7 +1521,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-028",
       "RYN-KBD-014",
       "RYN-MSE-014"
-    ]
+    ],
+    "member": "Namila",
+    "member_id": "RSL 014"
   },
   "RYN-KBD-014": {
     "id": "RYN-KBD-014",
@@ -1393,7 +1541,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-028",
       "RYN-KBD-014",
       "RYN-MSE-014"
-    ]
+    ],
+    "member": "Namila",
+    "member_id": "RSL 014"
   },
   "RYN-MSE-014": {
     "id": "RYN-MSE-014",
@@ -1411,7 +1561,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-028",
       "RYN-KBD-014",
       "RYN-MSE-014"
-    ]
+    ],
+    "member": "Namila",
+    "member_id": "RSL 014"
   },
   "RYN-CPU-015": {
     "id": "RYN-CPU-015",
@@ -1430,7 +1582,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-030",
       "RYN-KBD-015",
       "RYN-MSE-015"
-    ]
+    ],
+    "member": "Sankalpa",
+    "member_id": "RSL 015"
   },
   "RYN-MON-029": {
     "id": "RYN-MON-029",
@@ -1448,7 +1602,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-030",
       "RYN-KBD-015",
       "RYN-MSE-015"
-    ]
+    ],
+    "member": "Sankalpa",
+    "member_id": "RSL 015"
   },
   "RYN-MON-030": {
     "id": "RYN-MON-030",
@@ -1466,7 +1622,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-030",
       "RYN-KBD-015",
       "RYN-MSE-015"
-    ]
+    ],
+    "member": "Sankalpa",
+    "member_id": "RSL 015"
   },
   "RYN-KBD-015": {
     "id": "RYN-KBD-015",
@@ -1484,7 +1642,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-030",
       "RYN-KBD-015",
       "RYN-MSE-015"
-    ]
+    ],
+    "member": "Sankalpa",
+    "member_id": "RSL 015"
   },
   "RYN-MSE-015": {
     "id": "RYN-MSE-015",
@@ -1502,7 +1662,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-030",
       "RYN-KBD-015",
       "RYN-MSE-015"
-    ]
+    ],
+    "member": "Sankalpa",
+    "member_id": "RSL 015"
   },
   "RYN-CPU-016": {
     "id": "RYN-CPU-016",
@@ -1521,7 +1683,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-032",
       "RYN-KBD-016",
       "RYN-MSE-016"
-    ]
+    ],
+    "member": "Hiruni",
+    "member_id": "RSL 016"
   },
   "RYN-MON-031": {
     "id": "RYN-MON-031",
@@ -1539,7 +1703,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-032",
       "RYN-KBD-016",
       "RYN-MSE-016"
-    ]
+    ],
+    "member": "Hiruni",
+    "member_id": "RSL 016"
   },
   "RYN-MON-032": {
     "id": "RYN-MON-032",
@@ -1557,7 +1723,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-032",
       "RYN-KBD-016",
       "RYN-MSE-016"
-    ]
+    ],
+    "member": "Hiruni",
+    "member_id": "RSL 016"
   },
   "RYN-KBD-016": {
     "id": "RYN-KBD-016",
@@ -1575,7 +1743,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-032",
       "RYN-KBD-016",
       "RYN-MSE-016"
-    ]
+    ],
+    "member": "Hiruni",
+    "member_id": "RSL 016"
   },
   "RYN-MSE-016": {
     "id": "RYN-MSE-016",
@@ -1593,7 +1763,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-032",
       "RYN-KBD-016",
       "RYN-MSE-016"
-    ]
+    ],
+    "member": "Hiruni",
+    "member_id": "RSL 016"
   },
   "RYN-CPU-017": {
     "id": "RYN-CPU-017",
@@ -1612,7 +1784,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-034",
       "RYN-KBD-017",
       "RYN-MSE-017"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 017"
   },
   "RYN-MON-033": {
     "id": "RYN-MON-033",
@@ -1630,7 +1804,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-034",
       "RYN-KBD-017",
       "RYN-MSE-017"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 017"
   },
   "RYN-MON-034": {
     "id": "RYN-MON-034",
@@ -1648,7 +1824,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-034",
       "RYN-KBD-017",
       "RYN-MSE-017"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 017"
   },
   "RYN-KBD-017": {
     "id": "RYN-KBD-017",
@@ -1666,7 +1844,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-034",
       "RYN-KBD-017",
       "RYN-MSE-017"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 017"
   },
   "RYN-MSE-017": {
     "id": "RYN-MSE-017",
@@ -1684,7 +1864,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-034",
       "RYN-KBD-017",
       "RYN-MSE-017"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 017"
   },
   "RYN-CPU-018": {
     "id": "RYN-CPU-018",
@@ -1703,7 +1885,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-036",
       "RYN-KBD-018",
       "RYN-MSE-018"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 018"
   },
   "RYN-MON-035": {
     "id": "RYN-MON-035",
@@ -1721,7 +1905,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-036",
       "RYN-KBD-018",
       "RYN-MSE-018"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 018"
   },
   "RYN-MON-036": {
     "id": "RYN-MON-036",
@@ -1739,7 +1925,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-036",
       "RYN-KBD-018",
       "RYN-MSE-018"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 018"
   },
   "RYN-KBD-018": {
     "id": "RYN-KBD-018",
@@ -1757,7 +1945,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-036",
       "RYN-KBD-018",
       "RYN-MSE-018"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 018"
   },
   "RYN-MSE-018": {
     "id": "RYN-MSE-018",
@@ -1775,7 +1965,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-036",
       "RYN-KBD-018",
       "RYN-MSE-018"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 018"
   },
   "RYN-CPU-019": {
     "id": "RYN-CPU-019",
@@ -1794,7 +1986,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-038",
       "RYN-KBD-019",
       "RYN-MSE-019"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 019"
   },
   "RYN-MON-037": {
     "id": "RYN-MON-037",
@@ -1812,7 +2006,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-038",
       "RYN-KBD-019",
       "RYN-MSE-019"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 019"
   },
   "RYN-MON-038": {
     "id": "RYN-MON-038",
@@ -1830,7 +2026,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-038",
       "RYN-KBD-019",
       "RYN-MSE-019"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 019"
   },
   "RYN-KBD-019": {
     "id": "RYN-KBD-019",
@@ -1848,7 +2046,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-038",
       "RYN-KBD-019",
       "RYN-MSE-019"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 019"
   },
   "RYN-MSE-019": {
     "id": "RYN-MSE-019",
@@ -1866,7 +2066,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-038",
       "RYN-KBD-019",
       "RYN-MSE-019"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 019"
   },
   "RYN-CPU-020": {
     "id": "RYN-CPU-020",
@@ -1885,7 +2087,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-040",
       "RYN-KBD-020",
       "RYN-MSE-020"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 020"
   },
   "RYN-MON-039": {
     "id": "RYN-MON-039",
@@ -1903,7 +2107,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-040",
       "RYN-KBD-020",
       "RYN-MSE-020"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 020"
   },
   "RYN-MON-040": {
     "id": "RYN-MON-040",
@@ -1921,7 +2127,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-040",
       "RYN-KBD-020",
       "RYN-MSE-020"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 020"
   },
   "RYN-KBD-020": {
     "id": "RYN-KBD-020",
@@ -1939,7 +2147,9 @@ window.RIYAN_ASSETS = {
       "RYN-MON-040",
       "RYN-KBD-020",
       "RYN-MSE-020"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 020"
   },
   "RYN-MSE-020": {
     "id": "RYN-MSE-020",
@@ -1957,12 +2167,14 @@ window.RIYAN_ASSETS = {
       "RYN-MON-040",
       "RYN-KBD-020",
       "RYN-MSE-020"
-    ]
+    ],
+    "member": "Not Hired Yet",
+    "member_id": "RSL 020"
   },
   "RYN-HDS-001": {
     "id": "RYN-HDS-001",
     "cat": "Headset / Audio",
-    "ws": "Meeting Pool",
+    "ws": "Common Pool",
     "brand": "Jabra / Logitech USB",
     "specs": "Noise-Cancelling Mic, Teams/Zoom Certified",
     "photos": [],
@@ -1970,12 +2182,14 @@ window.RIYAN_ASSETS = {
       "RYN-HDS-001",
       "RYN-HDS-002",
       "RYN-HDS-003"
-    ]
+    ],
+    "member": "Shared / Meeting Room",
+    "remarks": "Working / Good"
   },
   "RYN-HDS-002": {
     "id": "RYN-HDS-002",
     "cat": "Headset / Audio",
-    "ws": "Meeting Pool",
+    "ws": "Common Pool",
     "brand": "Jabra / Logitech USB",
     "specs": "Noise-Cancelling Mic, Teams/Zoom Certified",
     "photos": [],
@@ -1983,12 +2197,14 @@ window.RIYAN_ASSETS = {
       "RYN-HDS-001",
       "RYN-HDS-002",
       "RYN-HDS-003"
-    ]
+    ],
+    "member": "Shared / Meeting Room",
+    "remarks": "Working / Good"
   },
   "RYN-HDS-003": {
     "id": "RYN-HDS-003",
     "cat": "Headset / Audio",
-    "ws": "Meeting Pool",
+    "ws": "Common Pool",
     "brand": "Jabra / Logitech USB",
     "specs": "Noise-Cancelling Mic, Teams/Zoom Certified",
     "photos": [],
@@ -1996,18 +2212,23 @@ window.RIYAN_ASSETS = {
       "RYN-HDS-001",
       "RYN-HDS-002",
       "RYN-HDS-003"
-    ]
+    ],
+    "member": "Shared / Meeting Room",
+    "remarks": "Working / Good"
   },
   "RYN-NET-WF01": {
     "id": "RYN-NET-WF01",
     "cat": "Network AP / Router",
-    "ws": "Main Office",
+    "ws": "Main Office Ceiling",
     "brand": "TP-Link Archer BE800 Wi-Fi 7",
     "specs": "BE19000 Tri-Band Wi-Fi 7 Router, Dual 10G Ports, LED Matrix + Touchscreen",
     "photos": [
       "images/wifi_7.jpg"
     ],
-    "siblings": []
+    "siblings": [],
+    "member": "All Office (IT Admin)",
+    "member_id": "ADMIN",
+    "remarks": "Working / Good"
   },
   "RYN-SRV-LG01": {
     "id": "RYN-SRV-LG01",
@@ -2018,7 +2239,10 @@ window.RIYAN_ASSETS = {
     "photos": [
       "images/server_nas.jpg"
     ],
-    "siblings": []
+    "siblings": [],
+    "member": "Company-wide File Server",
+    "member_id": "ADMIN",
+    "remarks": "Working / Good"
   },
   "RYN-FAN-001": {
     "id": "RYN-FAN-001",
@@ -2030,7 +2254,10 @@ window.RIYAN_ASSETS = {
     "siblings": [
       "RYN-FAN-001",
       "RYN-FAN-002"
-    ]
+    ],
+    "member": "Common Office Area",
+    "member_id": "ADMIN",
+    "remarks": "Working / Good"
   },
   "RYN-FAN-002": {
     "id": "RYN-FAN-002",
@@ -2042,7 +2269,10 @@ window.RIYAN_ASSETS = {
     "siblings": [
       "RYN-FAN-001",
       "RYN-FAN-002"
-    ]
+    ],
+    "member": "Common Office Area",
+    "member_id": "ADMIN",
+    "remarks": "Working / Good"
   },
   "RYN-CLR-001": {
     "id": "RYN-CLR-001",
@@ -2051,7 +2281,10 @@ window.RIYAN_ASSETS = {
     "brand": "Office Cooler Unit",
     "specs": "Office Cooling / Cooler Unit",
     "photos": [],
-    "siblings": []
+    "siblings": [],
+    "member": "Common Office Area",
+    "member_id": "ADMIN",
+    "remarks": "Working / Good"
   },
   "RYN-CAM-001": {
     "id": "RYN-CAM-001",
@@ -2065,7 +2298,10 @@ window.RIYAN_ASSETS = {
     "siblings": [
       "RYN-CAM-001",
       "RYN-CAM-002"
-    ]
+    ],
+    "member": "Common Office Area",
+    "member_id": "ADMIN",
+    "remarks": "Working / Good"
   },
   "RYN-CAM-002": {
     "id": "RYN-CAM-002",
@@ -2079,7 +2315,10 @@ window.RIYAN_ASSETS = {
     "siblings": [
       "RYN-CAM-001",
       "RYN-CAM-002"
-    ]
+    ],
+    "member": "Common Office Area",
+    "member_id": "ADMIN",
+    "remarks": "Working / Good"
   },
   "RYN-WBC-001": {
     "id": "RYN-WBC-001",
@@ -2094,7 +2333,9 @@ window.RIYAN_ASSETS = {
       "RYN-WBC-001",
       "RYN-WBC-002",
       "RYN-WBC-003"
-    ]
+    ],
+    "member": "Shared / Meeting Room",
+    "remarks": "Working / Good"
   },
   "RYN-WBC-002": {
     "id": "RYN-WBC-002",
@@ -2109,7 +2350,9 @@ window.RIYAN_ASSETS = {
       "RYN-WBC-001",
       "RYN-WBC-002",
       "RYN-WBC-003"
-    ]
+    ],
+    "member": "Shared / Meeting Room",
+    "remarks": "Working / Good"
   },
   "RYN-WBC-003": {
     "id": "RYN-WBC-003",
@@ -2124,6 +2367,8 @@ window.RIYAN_ASSETS = {
       "RYN-WBC-001",
       "RYN-WBC-002",
       "RYN-WBC-003"
-    ]
+    ],
+    "member": "Shared / Meeting Room",
+    "remarks": "Working / Good"
   }
 };
