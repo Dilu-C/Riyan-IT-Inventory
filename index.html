@@ -107,7 +107,13 @@ function render() {
           <h2 class="asset-title">${item.id}</h2>
           <div class="brand">${item.brand}</div>
           <div class="specs-box">${item.specs}</div>
-          ${item.remarks && item.remarks !== 'Working / Good' ? `<div style="margin-top:10px;padding:10px 14px;border-radius:10px;background:#FEF2F2;border:1px solid #FCA5A5;color:#991B1B;font-size:13px;font-weight:700;">Status / Note: ${item.remarks}</div>` : ''}
+          ${item.remarks && item.remarks !== 'Working / Good' ? (() => {
+            const isFault = /fault|dead|blink|flicker|no display|not working|not functional|issue|repair|broken/i.test(item.remarks);
+            const boxStyle = isFault
+              ? 'background:#FEF2F2;border:1px solid #FCA5A5;color:#991B1B;'
+              : 'background:#ECFDF5;border:1px solid #6EE7B7;color:#065F46;';
+            return `<div style="margin-top:10px;padding:10px 14px;border-radius:10px;${boxStyle}font-size:13px;font-weight:700;">Status / Note: ${item.remarks}</div>`;
+          })() : ''}
           ${sibHtml}
         </div>
       </div>
