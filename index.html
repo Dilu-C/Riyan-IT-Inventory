@@ -113,7 +113,7 @@ function render() {
             const statusText = item.remarks || 'Working / Good';
             const isNotPurchased = /not purchased/i.test(statusText);
             const hasFault = /fault|fail|dead|blink|flicker|no display|not working|not functional|does not|issue|repair|broken/i.test(statusText);
-            const isWorking = !isNotPurchased && !hasFault && /^(working|dedicated)/i.test(statusText);
+            const isWorking = !isNotPurchased && !hasFault && /^(working|dedicated)/i.test(statusText);
             const boxStyle = isWorking
               ? 'background:#ECFDF5;border:1px solid #6EE7B7;color:#065F46;'
               : isNotPurchased
