@@ -44,7 +44,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-01",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -159,7 +159,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-02",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -274,7 +274,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-03",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -389,7 +389,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-04",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -504,7 +504,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-05",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -619,7 +619,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-06",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -728,7 +728,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-07",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -819,7 +819,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-08",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -910,7 +910,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-09",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Connected via Display Adapter \u2014 Color blinking / flicker issue",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1001,7 +1001,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-10",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1092,7 +1092,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-11",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1183,7 +1183,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-12",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1274,7 +1274,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-13",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1365,7 +1365,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-14",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Monitor OK, but Power Cable & Adapter faulty (Not functional)",
+    "remarks": "Monitor OK, Power Cable & Adapter faulty / Color blinking issue (Not functional)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1456,7 +1456,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-15",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_asus.jpg"
     ],
@@ -1547,7 +1547,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-16",
     "brand": "GIGABYTE IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_gigabyte.jpg"
     ],
@@ -1638,7 +1638,7 @@ window.RIYAN_ASSETS = {
     "ws": "RYN-WS-17",
     "brand": "ASUS IPS Display",
     "specs": "Dual Monitor Setup - Narrow-Bezel IPS Display (Secondary (Right))",
-    "remarks": "Connected via Display Adapter (2 PCs have color blinking issue)",
+    "remarks": "Working (Connected via Display Adapter)",
     "photos": [
       "images/mon_asus.jpg"
     ],
